@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta · MurciaGram</title>
+  <meta name="description" content="Crea tu cuenta en MurciaGram.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/cabecera.js"></script>
+  <script type="module" src="js/registro.js"></script>
+</head>
+<body>
+  <div class="config-banner" role="status">
+    Modo demostración: rellena <code>js/firebase-config.js</code> con los datos de tu proyecto de Firebase. Las validaciones funcionan igualmente.
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Murcia<span>Gram</span></a>
+    <nav class="site-nav" aria-label="Principal">
+      <a class="nav-link" href="index.html#galeria">Galería</a>
+      <a class="nav-link" href="index.html#sobre">Sobre el proyecto</a>
+      <a class="nav-link" href="index.html#contacto">Contacto</a>
+      <a class="user-access" href="login.html" aria-label="Iniciar sesión o registrarse">
+        <svg width="22" height="22" aria-hidden="true"><use href="img/iconos.svg#i-user"></use></svg>
+      </a>
+    </nav>
+  </header>
+
+  <div class="auth-layout">
+    <aside class="brand-panel brand-panel--registro">
+      <h2>Tu próxima escapada empieza aquí.</h2>
+      <p>Crea tu cuenta de MurciaGram en menos de un minuto.</p>
+      <ul class="brand-list">
+        <li><svg width="22" height="22" aria-hidden="true"><use href="img/iconos.svg#i-shield"></use></svg> Contraseña gestionada por Firebase, nunca la guardamos</li>
+        <li><svg width="22" height="22" aria-hidden="true"><use href="img/iconos.svg#i-clock"></use></svg> Consulta tu historial de accesos</li>
+        <li><svg width="22" height="22" aria-hidden="true"><use href="img/iconos.svg#i-check"></use></svg> Datos tratados conforme al RGPD</li>
+      </ul>
+    </aside>
+
+    <main class="auth-main">
+      <section class="card card--register" aria-labelledby="titulo-registro">
+        <div class="card-header">
+          <h1 id="titulo-registro">Crear cuenta</h1>
+          <p>Los campos con <span class="req" aria-hidden="true">*</span> son obligatorios.</p>
+        </div>
+
+        <form id="form-registro" novalidate>
+          <div id="alerta-registro" class="alert" aria-live="assertive"></div>
+
+          <!-- ===== Datos personales ===== -->
+          <fieldset>
+            <legend>Datos personales</legend>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="nombre">Nombre <span class="req" aria-hidden="true">*</span></label>
+                <div class="input-wrap">
+                  <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-user"></use></svg>
+                  <input id="nombre" name="nombre" type="text" autocomplete="given-name" required maxlength="60"
+                         placeholder="Luis" aria-describedby="nombre-error">
+                </div>
+                <p class="field-error" id="nombre-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="apellidos">Apellidos <span class="req" aria-hidden="true">*</span></label>
+                <div class="input-wrap">
+                  <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-user"></use></svg>
+                  <input id="apellidos" name="apellidos" type="text" autocomplete="family-name" required maxlength="60"
+                         placeholder="García López" aria-describedby="apellidos-error">
+                </div>
+                <p class="field-error" id="apellidos-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="fechaNacimiento">Fecha de nacimiento <span class="req" aria-hidden="true">*</span></label>
+                <div class="input-wrap">
+                  <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-calendar"></use></svg>
+                  <input id="fechaNacimiento" name="fechaNacimiento" type="date" autocomplete="bday" required
+                         min="1900-01-01" aria-describedby="fechaNacimiento-error">
+                </div>
+                <p class="field-error" id="fechaNacimiento-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="telefono">Teléfono <span class="optional">(opcional)</span></label>
+                <div class="input-wrap">
+                  <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-phone"></use></svg>
+                  <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" maxlength="16"
+                         placeholder="612 345 678" aria-describedby="telefono-error">
+                </div>
+                <p class="field-error" id="telefono-error" aria-live="polite"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- ===== Dirección ===== -->
+          <fieldset>
+            <legend>Dirección postal</legend>
+
+            <div class="field">
+              <label for="direccion">Calle y número <span class="req" aria-hidden="true">*</span></label>
+              <div class="input-wrap">
+                <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-pin"></use></svg>
+                <input id="direccion" name="direccion" type="text" autocomplete="street-address" required maxlength="120"
+                       placeholder="C/ Mayor, 12, 3ºB" aria-describedby="direccion-error">
+              </div>
+              <p class="field-error" id="direccion-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-row form-row--cp">
+              <div class="field">
+                <label for="cp">Código postal <span class="req" aria-hidden="true">*</span></label>
+                <input id="cp" name="cp" type="text" class="no-icon" autocomplete="postal-code" inputmode="numeric"
+                       required maxlength="5" placeholder="30107" aria-describedby="cp-error">
+                <p class="field-error" id="cp-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="ciudad">Localidad <span class="req" aria-hidden="true">*</span></label>
+                <input id="ciudad" name="ciudad" type="text" class="no-icon" autocomplete="address-level2"
+                       required maxlength="60" placeholder="Murcia" aria-describedby="ciudad-error">
+                <p class="field-error" id="ciudad-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="provincia">Provincia <span class="req" aria-hidden="true">*</span></label>
+              <input id="provincia" name="provincia" type="text" class="no-icon" autocomplete="address-level1"
+                     required maxlength="60" placeholder="Murcia" aria-describedby="provincia-error">
+              <p class="field-error" id="provincia-error" aria-live="polite"></p>
+            </div>
+          </fieldset>
+
+          <!-- ===== Datos de acceso ===== -->
+          <fieldset>
+            <legend>Datos de acceso</legend>
+
+            <div class="field">
+              <label for="email">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+              <div class="input-wrap">
+                <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-mail"></use></svg>
+                <input id="email" name="email" type="email" autocomplete="email" required maxlength="120"
+                       placeholder="nombre@dominio.com" aria-describedby="email-hint email-error">
+              </div>
+              <p class="field-hint" id="email-hint">Será tu identificador para iniciar sesión.</p>
+              <p class="field-error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="password">Contraseña <span class="req" aria-hidden="true">*</span></label>
+              <div class="input-wrap">
+                <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-lock"></use></svg>
+                <input id="password" name="password" type="password" autocomplete="new-password" required
+                       minlength="8" maxlength="128" aria-describedby="password-hint password-error">
+                <button type="button" class="btn-icon" data-toggle-password="password"
+                        aria-label="Mostrar contraseña" aria-pressed="false" aria-controls="password">
+                  <svg class="icon-eye" aria-hidden="true"><use href="img/iconos.svg#i-eye"></use></svg>
+                  <svg class="icon-eye-off" aria-hidden="true"><use href="img/iconos.svg#i-eye-off"></use></svg>
+                </button>
+              </div>
+              <div class="strength" id="fuerza" data-level="0" aria-hidden="true">
+                <div class="strength-bar"><span></span></div>
+                <span class="strength-text"></span>
+              </div>
+              <p class="field-hint" id="password-hint">Mínimo 8 caracteres, con mayúscula, minúscula y número.</p>
+              <p class="field-error" id="password-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="password2">Repite la contraseña <span class="req" aria-hidden="true">*</span></label>
+              <div class="input-wrap">
+                <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-lock"></use></svg>
+                <input id="password2" name="password2" type="password" autocomplete="new-password" required
+                       maxlength="128" aria-describedby="password2-error">
+                <button type="button" class="btn-icon" data-toggle-password="password2"
+                        aria-label="Mostrar contraseña" aria-pressed="false" aria-controls="password2">
+                  <svg class="icon-eye" aria-hidden="true"><use href="img/iconos.svg#i-eye"></use></svg>
+                  <svg class="icon-eye-off" aria-hidden="true"><use href="img/iconos.svg#i-eye-off"></use></svg>
+                </button>
+              </div>
+              <p class="field-error" id="password2-error" aria-live="polite"></p>
+            </div>
+          </fieldset>
+
+          <!-- ===== Protección de datos (1ª capa informativa) ===== -->
+          <div class="privacy-box">
+            <strong>Información básica sobre protección de datos</strong>
+            <dl>
+              <dt>Responsable</dt><dd>MurciaGram (titular de la web)</dd>
+              <dt>Finalidad</dt><dd>Crear y gestionar tu cuenta y registrar tus accesos por seguridad.</dd>
+              <dt>Legitimación</dt><dd>Tu consentimiento y la ejecución del servicio que solicitas.</dd>
+              <dt>Destinatarios</dt><dd>Google Ireland Ltd. (Firebase) como encargado del tratamiento.</dd>
+              <dt>Derechos</dt><dd>Acceso, rectificación, supresión, oposición, limitación y portabilidad.</dd>
+            </dl>
+            <p class="privacy-more"><a href="privacidad.html" target="_blank" rel="noopener">Información adicional en la política de privacidad</a></p>
+          </div>
+
+          <div class="field">
+            <label class="check" for="privacidad">
+              <input id="privacidad" name="privacidad" type="checkbox" required aria-describedby="privacidad-error">
+              <span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>. <span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <p class="field-error" id="privacidad-error" aria-live="polite"></p>
+          </div>
+
+          <label class="check" for="comunicaciones">
+            <input id="comunicaciones" name="comunicaciones" type="checkbox">
+            <span>Quiero recibir novedades por correo (opcional, puedes darte de baja cuando quieras).</span>
+          </label>
+
+          <button id="btn-registro" type="submit" class="btn btn-primary">
+            <span class="spinner" aria-hidden="true"></span>
+            Crear cuenta
+          </button>
+
+          <p class="form-switch">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+        </form>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <p>© 2026 MurciaGram · Promoción turística de la Región de Murcia</p>
+  </footer>
+</body>
+</html>

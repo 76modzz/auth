@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>MurciaGram · Inspiración visual de la Región de Murcia</title>
+  <meta name="description" content="MurciaGram: descubre el patrimonio histórico, natural y gastronómico de los municipios de la Región de Murcia en una galería visual de inspiración.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#c8553d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MurciaGram · Inspiración visual de la Región de Murcia">
+  <meta property="og:description" content="Patrimonio, naturaleza y gastronomía de los municipios murcianos en una galería estilo Pinterest.">
+  <meta property="og:image" content="assets/img/murcia-desktop.jpg">
+  <meta property="og:url" content="https://76modzz.github.io/murciagram/">
+  <meta property="og:locale" content="es_ES">
+  <link rel="stylesheet" href="css/murciagram.css">
+  <script type="module" src="js/cabecera.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">Murcia<span>Gram</span></h1>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#galeria">Galería</a>
+      <a href="#sobre">Sobre el proyecto</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <!-- Icono de acceso a usuarios (requisito 4.3) -->
+    <a class="user-access" href="login.html" aria-label="Iniciar sesión o registrarse">
+      <svg width="22" height="22" aria-hidden="true"><use href="img/iconos.svg#i-user"></use></svg>
+    </a>
+  </header>
+
+  <aside class="sidebar" id="sobre" aria-label="Filtros y presentación">
+    <h2>Explora por tema</h2>
+    <ul class="filters">
+      <li><a href="#galeria">Todos</a></li>
+      <li><a href="#galeria">Patrimonio</a></li>
+      <li><a href="#galeria">Naturaleza</a></li>
+      <li><a href="#galeria">Gastronomía</a></li>
+    </ul>
+    <p>Una plataforma de la Consejería de Turismo para inspirarte en tu próxima escapada por la Región de Murcia.</p>
+  </aside>
+
+  <main class="gallery" id="galeria">
+      <article class="card" data-municipio="murcia" data-categoria="patrimonio" style="--order: 0">
+        <figure class="card-media">
+          <picture>
+            <source media="(width <= 600px)" srcset="assets/img/murcia-mobile.jpg">
+            <img src="assets/img/murcia-desktop.jpg" alt="Imagen representativa de Murcia capital, Región de Murcia" width="1000" height="1250" loading="lazy">
+          </picture>
+          <figcaption class="overlay">
+            <p class="overlay-text">La Catedral y el Real Casino resumen siglos de historia barroca y huerta en el corazón de la región.</p>
+            <span class="overlay-actions">
+              <input class="like-toggle" type="checkbox" id="like-murcia" data-like="murcia">
+              <label class="icon-btn like-label" for="like-murcia"><span class="visually-hidden">Me gusta Murcia capital</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.5 6.3 4.5c2 0 3.6 1.1 4.4 2.6.3.5 1.3.5 1.6 0 .8-1.5 2.4-2.6 4.4-2.6 3.7 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+              <a class="icon-btn" href="https://www.murcia.es" target="_blank" rel="noopener noreferrer"><span class="visually-hidden">Web oficial de Murcia capital (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
+            </span>
+          </figcaption>
+        </figure>
+        <header class="card-body">
+          <p class="card-tag">Patrimonio</p>
+          <h2 class="card-title">Murcia capital</h2>
+          <input class="save-toggle" type="checkbox" id="save-murcia">
+          <label class="btn-save" for="save-murcia"><span class="when-off">Guardar en mi tablero</span><span class="when-on">✓ Guardado</span></label>
+        </header>
+      </article>
+      <article class="card" data-municipio="lorca" data-categoria="patrimonio" style="--order: 1">
+        <figure class="card-media">
+          <picture>
+            <source media="(width <= 600px)" srcset="assets/img/lorca-mobile.jpg">
+            <img src="assets/img/lorca-desktop.jpg" alt="Imagen representativa de Lorca, Región de Murcia" width="1000" height="1250" loading="lazy">
+          </picture>
+          <figcaption class="overlay">
+            <p class="overlay-text">Ciudad barroca con un castillo imponente y una Semana Santa declarada de interés turístico internacional.</p>
+            <span class="overlay-actions">
+              <input class="like-toggle" type="checkbox" id="like-lorca" data-like="lorca">
+              <label class="icon-btn like-label" for="like-lorca"><span class="visually-hidden">Me gusta Lorca</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.5 6.3 4.5c2 0 3.6 1.1 4.4 2.6.3.5 1.3.5 1.6 0 .8-1.5 2.4-2.6 4.4-2.6 3.7 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+              <a class="icon-btn" href="https://www.lorca.es" target="_blank" rel="noopener noreferrer"><span class="visually-hidden">Web oficial de Lorca (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
+            </span>
+          </figcaption>
+        </figure>
+        <header class="card-body">
+          <p class="card-tag">Patrimonio</p>
+          <h2 class="card-title">Lorca</h2>
+          <input class="save-toggle" type="checkbox" id="save-lorca">
+          <label class="btn-save" for="save-lorca"><span class="when-off">Guardar en mi tablero</span><span class="when-on">✓ Guardado</span></label>
+        </header>
+      </article>
+      <article class="card" data-municipio="cartagena" data-categoria="patrimonio" style="--order: 2">
+        <figure class="card-media">
+          <picture>
+            <source media="(width <= 600px)" srcset="assets/img/cartagena-mobile.jpg">
+            <img src="assets/img/cartagena-desktop.jpg" alt="Imagen representativa de Cartagena, Región de Murcia" width="1000" height="1250" loading="lazy">
+          </picture>
+          <figcaption class="overlay">
+            <p class="overlay-text">Puerto milenario con Teatro Romano, arquitectura modernista y un legado militar único.</p>
+            <span class="overlay-actions">
+              <input class="like-toggle" type="checkbox" id="like-cartagena" data-like="cartagena">
+              <label class="icon-btn like-label" for="like-cartagena"><span class="visually-hidden">Me gusta Cartagena</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.5 6.3 4.5c2 0 3.6 1.1 4.4 2.6.3.5 1.3.5 1.6 0 .8-1.5 2.4-2.6 4.4-2.6 3.7 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+              <a class="icon-btn" href="https://www.cartagena.es" target="_blank" rel="noopener noreferrer"><span class="visually-hidden">Web oficial de Cartagena (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
+            </span>
+          </figcaption>
+        </figure>
+        <header class="card-body">
+          <p class="card-tag">Patrimonio</p>
+          <h2 class="card-title">Cartagena</h2>
+          <input class="save-toggle" type="checkbox" id="save-cartagena">
+          <label class="btn-save" for="save-cartagena"><span class="when-off">Guardar en mi tablero</span><span class="when-on">✓ Guardado</span></label>
+        </header>
+      </article>
+      <article class="card" data-municipio="caravaca" data-categoria="patrimonio" style="--order: 3">
+        <figure class="card-media">
+          <picture>
+            <source media="(width <= 600px)" srcset="assets/img/caravaca-mobile.jpg">
+            <img src="assets/img/caravaca-desktop.jpg" alt="Imagen representativa de Caravaca de la Cruz, Región de Murcia" width="1000" height="1250" loading="lazy">
+          </picture>
+          <figcaption class="overlay">
+            <p class="overlay-text">Ciudad Santa de peregrinación, con la Basílica de la Vera Cruz presidiendo el casco antiguo.</p>
+            <span class="overlay-actions">
+              <input class="like-toggle" type="checkbox" id="like-caravaca" data-like="caravaca">
+              <label class="icon-btn like-label" for="like-caravaca"><span class="visually-hidden">Me gusta Caravaca de la Cruz</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.5 6.3 4.5c2 0 3.6 1.1 4.4 2.6.3.5 1.3.5 1.6 0 .8-1.5 2.4-2.6 4.4-2.6 3.7 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+              <a class="icon-btn" href="https://www.caravaca.org" target="_blank" rel="noopener noreferrer"><span class="visually-hidden">Web oficial de Caravaca de la Cruz (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
+            </span>
+          </figcaption>
+        </figure>
+        <header class="card-body">
+          <p class="card-tag">Patrimonio</p>
+          <h2 class="card-title">Caravaca de la Cruz</h2>
+          <input class="save-toggle" type="checkbox" id="save-caravaca">
+          <label class="btn-save" for="save-caravaca"><span class="when-off">Guardar en mi tablero</span><span class="when-on">✓ Guardado</span></label>
+        </header>
+      </article>
+      <article class="card" data-municipio="aguilas" data-categoria="naturaleza" style="--order: 4">
+        <figure class="card-media">
+          <picture>
+            <source media="(width <= 600px)" srcset="assets/img/aguilas-mobile.jpg">
+            <img src="assets/img/aguilas-desktop.jpg" alt="Imagen representativa de Águilas, Región de Murcia" width="1000" height="1250" loading="lazy">
+          </picture>
+          <figcaption class="overlay">
+            <p class="overlay-text">Playas de aguas cristalinas, el castillo de San Juan y un litoral que mira al Mediterráneo.</p>
+            <span class="overlay-actions">
+              <input class="like-toggle" type="checkbox" id="like-aguilas" data-like="aguilas">
+              <label class="icon-btn like-label" for="like-aguilas"><span class="visually-hidden">Me gusta Águilas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.5 6.3 4.5c2 0 3.6 1.1 4.4 2.6.3.5 1.3.5 1.6 0 .8-1.5 2.4-2.6 4.4-2.6 3.7 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+              <a class="icon-btn" href="https://www.aguilas.es" target="_blank" rel="noopener noreferrer"><span class="visually-hidden">Web oficial de Águilas (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
+            </span>
+          </figcaption>
+        </figure>
+        <header class="card-body">
+          <p class="card-tag">Naturaleza</p>
+          <h2 class="card-title">Águilas</h2>
+          <input class="save-toggle" type="checkbox" id="save-aguilas">
+          <label class="btn-save" for="save-aguilas"><span class="when-off">Guardar en mi tablero</span><span class="when-on">✓ Guardado</span></label>
+        </header>
+      </article>
+      <article class="card" data-municipio="mula" data-categoria="gastronomía" style="--order: 5">
+        <figure class="card-media">
+          <picture>
+            <source media="(width <= 600px)" srcset="assets/img/mula-mobile.jpg">
+            <img src="assets/img/mula-desktop.jpg" alt="Imagen representativa de Mula, Región de Murcia" width="1000" height="1250" loading="lazy">
+          </picture>
+          <figcaption class="overlay">
+            <p class="overlay-text">Casco histórico, castillo y una huerta que da lugar a una cocina de interior con mucho carácter.</p>
+            <span class="overlay-actions">
+              <input class="like-toggle" type="checkbox" id="like-mula" data-like="mula">
+              <label class="icon-btn like-label" for="like-mula"><span class="visually-hidden">Me gusta Mula</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.5 6.3 4.5c2 0 3.6 1.1 4.4 2.6.3.5 1.3.5 1.6 0 .8-1.5 2.4-2.6 4.4-2.6 3.7 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+              <a class="icon-btn" href="https://www.mula.es" target="_blank" rel="noopener noreferrer"><span class="visually-hidden">Web oficial de Mula (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
+            </span>
+          </figcaption>
+        </figure>
+        <header class="card-body">
+          <p class="card-tag">Gastronomía</p>
+          <h2 class="card-title">Mula</h2>
+          <input class="save-toggle" type="checkbox" id="save-mula">
+          <label class="btn-save" for="save-mula"><span class="when-off">Guardar en mi tablero</span><span class="when-on">✓ Guardado</span></label>
+        </header>
+      </article>
+      <article class="card" data-municipio="cieza" data-categoria="naturaleza" style="--order: 6">
+        <figure class="card-media">
+          <picture>
+            <source media="(width <= 600px)" srcset="assets/img/cieza-mobile.jpg">
+            <img src="assets/img/cieza-desktop.jpg" alt="Imagen representativa de Cieza, Región de Murcia" width="1000" height="1250" loading="lazy">
+          </picture>
+          <figcaption class="overlay">
+            <p class="overlay-text">El río Segura y los campos de melocotoneros en flor pintan de rosa la primavera cieza.</p>
+            <span class="overlay-actions">
+              <input class="like-toggle" type="checkbox" id="like-cieza" data-like="cieza">
+              <label class="icon-btn like-label" for="like-cieza"><span class="visually-hidden">Me gusta Cieza</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.5 6.3 4.5c2 0 3.6 1.1 4.4 2.6.3.5 1.3.5 1.6 0 .8-1.5 2.4-2.6 4.4-2.6 3.7 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+              <a class="icon-btn" href="https://www.cieza.es" target="_blank" rel="noopener noreferrer"><span class="visually-hidden">Web oficial de Cieza (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
+            </span>
+          </figcaption>
+        </figure>
+        <header class="card-body">
+          <p class="card-tag">Naturaleza</p>
+          <h2 class="card-title">Cieza</h2>
+          <input class="save-toggle" type="checkbox" id="save-cieza">
+          <label class="btn-save" for="save-cieza"><span class="when-off">Guardar en mi tablero</span><span class="when-on">✓ Guardado</span></label>
+        </header>
+      </article>
+      <article class="card" data-municipio="calblanque" data-categoria="naturaleza" style="--order: 7">
+        <figure class="card-media">
+          <picture>
+            <source media="(width <= 600px)" srcset="assets/img/calblanque-mobile.jpg">
+            <img src="assets/img/calblanque-desktop.jpg" alt="Imagen representativa de Calblanque, Región de Murcia" width="1000" height="1250" loading="lazy">
+          </picture>
+          <figcaption class="overlay">
+            <p class="overlay-text">Parque regional de dunas, calas vírgenes y arenas blancas junto a la sierra de la Fausilla.</p>
+            <span class="overlay-actions">
+              <input class="like-toggle" type="checkbox" id="like-calblanque" data-like="calblanque">
+              <label class="icon-btn like-label" for="like-calblanque"><span class="visually-hidden">Me gusta Calblanque</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.6 4.5 6.3 4.5c2 0 3.6 1.1 4.4 2.6.3.5 1.3.5 1.6 0 .8-1.5 2.4-2.6 4.4-2.6 3.7 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+              <a class="icon-btn" href="https://www.cartagena.es" target="_blank" rel="noopener noreferrer"><span class="visually-hidden">Web oficial de Calblanque (se abre en una pestaña nueva)</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
+            </span>
+          </figcaption>
+        </figure>
+        <header class="card-body">
+          <p class="card-tag">Naturaleza</p>
+          <h2 class="card-title">Calblanque</h2>
+          <input class="save-toggle" type="checkbox" id="save-calblanque">
+          <label class="btn-save" for="save-calblanque"><span class="when-off">Guardar en mi tablero</span><span class="when-on">✓ Guardado</span></label>
+        </header>
+      </article>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <p>© 2026 MurciaGram · Promoción turística de la Región de Murcia · Práctica de CSS3</p>
+  </footer>
+</body>
+</html>

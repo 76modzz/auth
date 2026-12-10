@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión · MurciaGram</title>
+  <meta name="description" content="Accede a tu cuenta de MurciaGram.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/cabecera.js"></script>
+  <script type="module" src="js/login.js"></script>
+</head>
+<body>
+  <div class="config-banner" role="status">
+    Modo demostración: rellena <code>js/firebase-config.js</code> con los datos de tu proyecto de Firebase. Las validaciones funcionan igualmente.
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Murcia<span>Gram</span></a>
+    <nav class="site-nav" aria-label="Principal">
+      <a class="nav-link" href="index.html#galeria">Galería</a>
+      <a class="nav-link" href="index.html#sobre">Sobre el proyecto</a>
+      <a class="nav-link" href="index.html#contacto">Contacto</a>
+      <a class="user-access" href="login.html" aria-label="Iniciar sesión o registrarse">
+        <svg width="22" height="22" aria-hidden="true"><use href="img/iconos.svg#i-user"></use></svg>
+      </a>
+    </nav>
+  </header>
+
+  <div class="auth-layout">
+    <aside class="brand-panel brand-panel--login">
+      <h2>Bienvenido de nuevo.</h2>
+      <p>Inicia sesión y sigue descubriendo la Región de Murcia.</p>
+      <ul class="brand-list">
+        <li><svg width="22" height="22" aria-hidden="true"><use href="img/iconos.svg#i-shield"></use></svg> Autenticación segura con Firebase</li>
+        <li><svg width="22" height="22" aria-hidden="true"><use href="img/iconos.svg#i-clock"></use></svg> Cada acceso queda registrado en tu perfil</li>
+      </ul>
+    </aside>
+
+    <main class="auth-main">
+      <section class="card card--login" aria-labelledby="titulo-login">
+        <div class="card-header">
+          <h1 id="titulo-login">Iniciar sesión</h1>
+          <p>Accede con tu correo y contraseña.</p>
+        </div>
+
+        <form id="form-login" novalidate>
+          <div id="alerta-login" class="alert" aria-live="assertive"></div>
+
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <div class="input-wrap">
+              <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-mail"></use></svg>
+              <input id="email" name="email" type="email" autocomplete="username" required maxlength="120"
+                     placeholder="nombre@dominio.com" aria-describedby="email-error">
+            </div>
+            <p class="field-error" id="email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <div class="input-wrap">
+              <svg class="input-icon" aria-hidden="true"><use href="img/iconos.svg#i-lock"></use></svg>
+              <input id="password" name="password" type="password" autocomplete="current-password" required
+                     maxlength="128" aria-describedby="password-error">
+              <button type="button" class="btn-icon" data-toggle-password="password"
+                      aria-label="Mostrar contraseña" aria-pressed="false" aria-controls="password">
+                <svg class="icon-eye" aria-hidden="true"><use href="img/iconos.svg#i-eye"></use></svg>
+                <svg class="icon-eye-off" aria-hidden="true"><use href="img/iconos.svg#i-eye-off"></use></svg>
+              </button>
+            </div>
+            <p class="field-error" id="password-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-meta">
+            <label class="check" for="recordar">
+              <input id="recordar" name="recordar" type="checkbox" checked>
+              <span>Recordarme</span>
+            </label>
+            <button type="button" id="btn-olvido" class="btn-link">¿Has olvidado la contraseña?</button>
+          </div>
+
+          <button id="btn-login" type="submit" class="btn btn-primary">
+            <span class="spinner" aria-hidden="true"></span>
+            Iniciar sesión
+          </button>
+
+          <p class="form-switch">¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+        </form>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <p>© 2026 MurciaGram · Promoción turística de la Región de Murcia</p>
+  </footer>
+</body>
+</html>
